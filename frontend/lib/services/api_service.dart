@@ -7,11 +7,10 @@ import 'dart:io';
 import 'package:http/http.dart' as http;
 
 class ApiService {
-  // For Render, pass --dart-define=API_BASE_URL=https://your-service.onrender.com
-  // Keep the default pointed at Android emulator localhost for local development.
+  // Override with --dart-define=API_BASE_URL=... when you need a different backend.
   static const String BASE_URL = String.fromEnvironment(
     "API_BASE_URL",
-    defaultValue: "http://10.0.2.2:8000",
+    defaultValue: "https://ai-smart-farmer.onrender.com",
   );
 
   // POST image to /predict-plant, return decoded JSON
