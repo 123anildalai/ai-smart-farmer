@@ -20,7 +20,7 @@ def _read_root():
 
 
 def _health_check():
-    return {"status": "healthy"}
+    return {"status": "ok"}
 
 
 async def _predict_plant(file: UploadFile = File(...)):

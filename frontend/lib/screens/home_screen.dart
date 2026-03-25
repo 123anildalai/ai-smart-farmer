@@ -23,7 +23,10 @@ class HomeScreen extends StatelessWidget {
     final provider = ctx.read<PlantProvider>();
     await provider.analyzeImage(file);
 
-    if (ctx.mounted && provider.error == null) {
+    final hasResults =
+        provider.plantResult != null || provider.diseaseResult != null;
+
+    if (ctx.mounted && provider.error == null && hasResults) {
       Navigator.push(
         ctx,
         MaterialPageRoute(builder: (_) => const ResultScreen()),
@@ -90,6 +93,16 @@ class HomeScreen extends StatelessWidget {
                   Text(
                     provider.error!,
                     style: const TextStyle(color: Colors.red, fontSize: 14),
+                  ),
+                ],
+                if (provider.warning != null) ...[
+                  const SizedBox(height: 12),
+                  Text(
+                    provider.warning!,
+                    style: TextStyle(
+                      color: Colors.orange.shade800,
+                      fontSize: 13,
+                    ),
                   ),
                 ],
               ],

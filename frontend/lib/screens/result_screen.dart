@@ -32,18 +32,32 @@ class _ResultScreenState extends State<ResultScreen> {
   }
 
   void _readAloud(Map? plant, Map? disease) {
-    if (plant == null) return;
     final l10n = AppLocalizations.of(context)!;
-    final text = [
-      l10n.speechPlant(plant['plant_name']?.toString() ?? ''),
-      l10n.speechConfidence('${plant['confidence'] ?? '0'}'),
-      disease?['disease'] == 'Healthy'
-          ? l10n.speechHealthy
-          : l10n.speechDisease(
-              disease?['disease']?.toString() ?? '',
-              disease?['treatment']?.toString() ?? '',
-            ),
-    ].join(' ');
+    final spokenParts = <String>[];
+
+    if (plant != null) {
+      spokenParts.add(
+        l10n.speechPlant(plant['plant_name']?.toString() ?? ''),
+      );
+      spokenParts.add(
+        l10n.speechConfidence('${plant['confidence'] ?? '0'}'),
+      );
+    }
+
+    if (disease != null) {
+      spokenParts.add(
+        disease['disease'] == 'Healthy'
+            ? l10n.speechHealthy
+            : l10n.speechDisease(
+                disease['disease']?.toString() ?? '',
+                disease['treatment']?.toString() ?? '',
+              ),
+      );
+    }
+
+    if (spokenParts.isEmpty) return;
+
+    final text = spokenParts.join(' ');
     _voice.speak(text);
   }
 
@@ -97,6 +111,22 @@ class _ResultScreenState extends State<ResultScreen> {
         padding: const EdgeInsets.all(16),
         child: Column(
           children: [
+            if (provider.warning != null) ...[
+              Container(
+                width: double.infinity,
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: Colors.amber.shade100,
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: Colors.amber.shade300),
+                ),
+                child: Text(
+                  provider.warning!,
+                  style: const TextStyle(fontSize: 13),
+                ),
+              ),
+              const SizedBox(height: 16),
+            ],
             if (provider.selectedImage != null)
               ClipRRect(
                 borderRadius: BorderRadius.circular(12),
