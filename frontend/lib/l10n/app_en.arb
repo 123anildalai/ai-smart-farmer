@@ -1,0 +1,38 @@
+{
+  "@@locale": "en",
+  "appTitle": "Kisan Assistant",
+  "takePhoto": "Take Photo",
+  "chooseGallery": "Choose from Gallery",
+  "analyzing": "Analyzing your plant...",
+  "takePlantPhoto": "Take a photo of your plant",
+  "analysisResult": "Analysis Result",
+  "confidenceLabel": "Confidence",
+  "waterLabel": "Water",
+  "sunlightLabel": "Sunlight",
+  "growsInLabel": "Grows in",
+  "daysLabel": "days",
+  "healthy": "Plant is Healthy",
+  "severityLabel": "Severity",
+  "treatmentLabel": "Treatment",
+  "readAloud": "Read Results Aloud",
+  "speechPlant": "Your plant is {plantName}.",
+  "@speechPlant": {
+    "placeholders": {
+      "plantName": {}
+    }
+  },
+  "speechConfidence": "Confidence is {confidence} percent.",
+  "@speechConfidence": {
+    "placeholders": {
+      "confidence": {}
+    }
+  },
+  "speechHealthy": "The plant looks healthy.",
+  "speechDisease": "Disease detected: {disease}. {treatment}",
+  "@speechDisease": {
+    "placeholders": {
+      "disease": {},
+      "treatment": {}
+    }
+  }
+}

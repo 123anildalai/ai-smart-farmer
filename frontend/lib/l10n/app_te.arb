@@ -1,0 +1,22 @@
+{
+  "@@locale": "te",
+  "appTitle": "రైతు సహాయకుడు",
+  "takePhoto": "ఫోటో తీయండి",
+  "chooseGallery": "గ్యాలరీ నుండి ఎంచుకోండి",
+  "analyzing": "మీ మొక్కను విశ్లేషిస్తున్నాము...",
+  "takePlantPhoto": "మీ మొక్క ఫోటో తీయండి",
+  "analysisResult": "విశ్లేషణ ఫలితం",
+  "confidenceLabel": "నమ్మకం",
+  "waterLabel": "నీరు",
+  "sunlightLabel": "సూర్యకాంతి",
+  "growsInLabel": "పెరుగుదల కాలం",
+  "daysLabel": "రోజులు",
+  "healthy": "మొక్క ఆరోగ్యంగా ఉంది",
+  "severityLabel": "తీవ్రత",
+  "treatmentLabel": "చికిత్స",
+  "readAloud": "ఫలితాన్ని వినిపించండి",
+  "speechPlant": "మీ మొక్క {plantName}.",
+  "speechConfidence": "నమ్మకం {confidence} శాతం.",
+  "speechHealthy": "మొక్క ఆరోగ్యంగా కనిపిస్తోంది.",
+  "speechDisease": "రోగం గుర్తించబడింది: {disease}. {treatment}"
+}

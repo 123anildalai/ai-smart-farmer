@@ -1,0 +1,22 @@
+{
+  "@@locale": "pa",
+  "appTitle": "ਕਿਸਾਨ ਸਹਾਇਕ",
+  "takePhoto": "ਫੋਟੋ ਲਓ",
+  "chooseGallery": "ਗੈਲਰੀ ਤੋਂ ਚੁਣੋ",
+  "analyzing": "ਤੁਹਾਡੇ ਪੌਦੇ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...",
+  "takePlantPhoto": "ਆਪਣੇ ਪੌਦੇ ਦੀ ਫੋਟੋ ਲਓ",
+  "analysisResult": "ਵਿਸ਼ਲੇਸ਼ਣ ਨਤੀਜਾ",
+  "confidenceLabel": "ਭਰੋਸਾ",
+  "waterLabel": "ਪਾਣੀ",
+  "sunlightLabel": "ਧੁੱਪ",
+  "growsInLabel": "ਵਧਣ ਦਾ ਸਮਾਂ",
+  "daysLabel": "ਦਿਨ",
+  "healthy": "ਪੌਦਾ ਸਿਹਤਮੰਦ ਹੈ",
+  "severityLabel": "ਤੀਬਰਤਾ",
+  "treatmentLabel": "ਇਲਾਜ",
+  "readAloud": "ਨਤੀਜਾ ਸੁਣਾਓ",
+  "speechPlant": "ਤੁਹਾਡਾ ਪੌਦਾ {plantName} ਹੈ.",
+  "speechConfidence": "ਭਰੋਸਾ {confidence} ਫੀਸਦੀ ਹੈ.",
+  "speechHealthy": "ਪੌਦਾ ਸਿਹਤਮੰਦ ਲੱਗਦਾ ਹੈ.",
+  "speechDisease": "ਰੋਗ ਮਿਲਿਆ ਹੈ: {disease}. {treatment}"
+}

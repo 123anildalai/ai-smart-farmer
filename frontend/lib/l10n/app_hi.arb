@@ -1,0 +1,22 @@
+{
+  "@@locale": "hi",
+  "appTitle": "किसान सहायक",
+  "takePhoto": "फोटो लें",
+  "chooseGallery": "गैलरी से चुनें",
+  "analyzing": "आपके पौधे का विश्लेषण हो रहा है...",
+  "takePlantPhoto": "अपने पौधे की फोटो लें",
+  "analysisResult": "विश्लेषण परिणाम",
+  "confidenceLabel": "विश्वास",
+  "waterLabel": "पानी",
+  "sunlightLabel": "धूप",
+  "growsInLabel": "उगने का समय",
+  "daysLabel": "दिन",
+  "healthy": "पौधा स्वस्थ है",
+  "severityLabel": "गंभीरता",
+  "treatmentLabel": "उपचार",
+  "readAloud": "परिणाम सुनें",
+  "speechPlant": "आपका पौधा {plantName} है।",
+  "speechConfidence": "विश्वास {confidence} प्रतिशत है।",
+  "speechHealthy": "पौधा स्वस्थ दिख रहा है।",
+  "speechDisease": "रोग पाया गया: {disease}। {treatment}"
+}

@@ -1,0 +1,22 @@
+{
+  "@@locale": "ur",
+  "appTitle": "کسان معاون",
+  "takePhoto": "تصویر لیں",
+  "chooseGallery": "گیلری سے منتخب کریں",
+  "analyzing": "آپ کے پودے کا تجزیہ کیا جا رہا ہے...",
+  "takePlantPhoto": "اپنے پودے کی تصویر لیں",
+  "analysisResult": "تجزیہ نتیجہ",
+  "confidenceLabel": "اعتماد",
+  "waterLabel": "پانی",
+  "sunlightLabel": "دھوپ",
+  "growsInLabel": "اگنے کا وقت",
+  "daysLabel": "دن",
+  "healthy": "پودا صحت مند ہے",
+  "severityLabel": "شدت",
+  "treatmentLabel": "علاج",
+  "readAloud": "نتائج سنائیں",
+  "speechPlant": "آپ کا پودا {plantName} ہے۔",
+  "speechConfidence": "اعتماد {confidence} فیصد ہے۔",
+  "speechHealthy": "پودا صحت مند لگ رہا ہے۔",
+  "speechDisease": "بیماری پائی گئی: {disease}۔ {treatment}"
+}

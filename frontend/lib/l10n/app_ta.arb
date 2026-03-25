@@ -1,0 +1,22 @@
+{
+  "@@locale": "ta",
+  "appTitle": "விவசாயி உதவியாளர்",
+  "takePhoto": "புகைப்படம் எடுக்கவும்",
+  "chooseGallery": "கேலரியில் இருந்து தேர்வு செய்யவும்",
+  "analyzing": "உங்கள் செடி பகுப்பாய்வு செய்யப்படுகிறது...",
+  "takePlantPhoto": "உங்கள் செடியின் புகைப்படம் எடுக்கவும்",
+  "analysisResult": "பகுப்பாய்வு முடிவு",
+  "confidenceLabel": "நம்பகத்தன்மை",
+  "waterLabel": "தண்ணீர்",
+  "sunlightLabel": "சூரியஒளி",
+  "growsInLabel": "வளரும் காலம்",
+  "daysLabel": "நாட்கள்",
+  "healthy": "செடி ஆரோக்கியமாக உள்ளது",
+  "severityLabel": "தீவிரம்",
+  "treatmentLabel": "சிகிச்சை",
+  "readAloud": "முடிவை ஒலிக்க",
+  "speechPlant": "உங்கள் செடி {plantName}.",
+  "speechConfidence": "நம்பகத்தன்மை {confidence} சதவீதம்.",
+  "speechHealthy": "இந்த செடி ஆரோக்கியமாக உள்ளது.",
+  "speechDisease": "நோய் கண்டறியப்பட்டது: {disease}. {treatment}"
+}

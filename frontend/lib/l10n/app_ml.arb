@@ -1,0 +1,22 @@
+{
+  "@@locale": "ml",
+  "appTitle": "കർഷക സഹായി",
+  "takePhoto": "ഫോട്ടോ എടുക്കുക",
+  "chooseGallery": "ഗാലറിയിൽ നിന്ന് തിരഞ്ഞെടുക്കുക",
+  "analyzing": "നിങ്ങളുടെ ചെടി വിശകലനം ചെയ്യുകയാണ്...",
+  "takePlantPhoto": "നിങ്ങളുടെ ചെടിയുടെ ഫോട്ടോ എടുക്കുക",
+  "analysisResult": "വിശകലന ഫലം",
+  "confidenceLabel": "വിശ്വാസം",
+  "waterLabel": "വെള്ളം",
+  "sunlightLabel": "സൂര്യപ്രകാശം",
+  "growsInLabel": "വളരാൻ വേണ്ട സമയം",
+  "daysLabel": "ദിവസങ്ങൾ",
+  "healthy": "ചെടി ആരോഗ്യകരമാണ്",
+  "severityLabel": "തീവ്രത",
+  "treatmentLabel": "ചികിത്സ",
+  "readAloud": "ഫലം വായിച്ചു കേൾപ്പിക്കുക",
+  "speechPlant": "നിങ്ങളുടെ ചെടി {plantName} ആണ്.",
+  "speechConfidence": "വിശ്വാസം {confidence} ശതമാനം.",
+  "speechHealthy": "ചെടി ആരോഗ്യകരമായി കാണപ്പെടുന്നു.",
+  "speechDisease": "രോഗം കണ്ടെത്തി: {disease}. {treatment}"
+}

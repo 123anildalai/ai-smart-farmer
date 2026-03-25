@@ -1,0 +1,22 @@
+{
+  "@@locale": "gu",
+  "appTitle": "ખેડૂત સહાયક",
+  "takePhoto": "ફોટો લો",
+  "chooseGallery": "ગેલેરીમાંથી પસંદ કરો",
+  "analyzing": "તમારા છોડનું વિશ્લેષણ થઈ રહ્યું છે...",
+  "takePlantPhoto": "તમારા છોડનો ફોટો લો",
+  "analysisResult": "વિશ્લેષણ પરિણામ",
+  "confidenceLabel": "વિશ્વાસ",
+  "waterLabel": "પાણી",
+  "sunlightLabel": "સૂર્યપ્રકાશ",
+  "growsInLabel": "વિકાસ સમય",
+  "daysLabel": "દિવસ",
+  "healthy": "છોડ સ્વસ્થ છે",
+  "severityLabel": "તીવ્રતા",
+  "treatmentLabel": "ઉપચાર",
+  "readAloud": "પરિણામ બોલીને સાંભળાવો",
+  "speechPlant": "તમારો છોડ {plantName} છે.",
+  "speechConfidence": "વિશ્વાસ {confidence} ટકા છે.",
+  "speechHealthy": "છોડ સ્વસ્થ લાગે છે.",
+  "speechDisease": "રોગ જોવા મળ્યો: {disease}. {treatment}"
+}
