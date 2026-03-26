@@ -1,6 +1,6 @@
 fastapi
-uvicorn[standard]
-python-multipart
-tensorflow
+uvicorn
 pillow
-opencv-python
+numpy
+tensorflow-cpu==2.15.0
+python-multipart
