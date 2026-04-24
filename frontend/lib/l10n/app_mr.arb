@@ -1,0 +1,22 @@
+{
+  "@@locale": "mr",
+  "appTitle": "शेतकरी सहाय्यक",
+  "takePhoto": "फोटो काढा",
+  "chooseGallery": "गॅलरीतून निवडा",
+  "analyzing": "तुमच्या रोपाचे विश्लेषण सुरू आहे...",
+  "takePlantPhoto": "तुमच्या रोपाचा फोटो काढा",
+  "analysisResult": "विश्लेषण निकाल",
+  "confidenceLabel": "विश्वास",
+  "waterLabel": "पाणी",
+  "sunlightLabel": "सूर्यप्रकाश",
+  "growsInLabel": "वाढीचा कालावधी",
+  "daysLabel": "दिवस",
+  "healthy": "रोप निरोगी आहे",
+  "severityLabel": "तीव्रता",
+  "treatmentLabel": "उपचार",
+  "readAloud": "निकाल मोठ्याने वाचा",
+  "speechPlant": "तुमचे रोप {plantName} आहे.",
+  "speechConfidence": "विश्वास {confidence} टक्के आहे.",
+  "speechHealthy": "रोप निरोगी दिसत आहे.",
+  "speechDisease": "रोग आढळला: {disease}. {treatment}"
+}

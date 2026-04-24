@@ -1,0 +1,22 @@
+{
+  "@@locale": "kn",
+  "appTitle": "ರೈತ ಸಹಾಯಕ",
+  "takePhoto": "ಫೋಟೋ ತೆಗೆಯಿರಿ",
+  "chooseGallery": "ಗ್ಯಾಲರಿಯಿಂದ ಆಯ್ಕೆಮಾಡಿ",
+  "analyzing": "ನಿಮ್ಮ ಸಸಿಯನ್ನು ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ...",
+  "takePlantPhoto": "ನಿಮ್ಮ ಸಸ್ಯದ ಫೋಟೋ ತೆಗೆಯಿರಿ",
+  "analysisResult": "ವಿಶ್ಲೇಷಣೆಯ ಫಲಿತಾಂಶ",
+  "confidenceLabel": "ನಂಬಿಕೆ",
+  "waterLabel": "ನೀರು",
+  "sunlightLabel": "ಸೂರ್ಯಬೆಳಕು",
+  "growsInLabel": "ಬೆಳೆಯುವ ಅವಧಿ",
+  "daysLabel": "ದಿನಗಳು",
+  "healthy": "ಸಸಿ ಆರೋಗ್ಯಕರವಾಗಿದೆ",
+  "severityLabel": "ತೀವ್ರತೆ",
+  "treatmentLabel": "ಚಿಕಿತ್ಸೆ",
+  "readAloud": "ಫಲಿತಾಂಶವನ್ನು ಓದಿ ಕೇಳಿಸಿ",
+  "speechPlant": "ನಿಮ್ಮ ಸಸಿ {plantName}.",
+  "speechConfidence": "ನಂಬಿಕೆ {confidence} ಶೇಕಡಾ.",
+  "speechHealthy": "ಸಸಿ ಆರೋಗ್ಯಕರವಾಗಿ ಕಾಣುತ್ತಿದೆ.",
+  "speechDisease": "ರೋಗ ಪತ್ತೆಯಾಗಿದೆ: {disease}. {treatment}"
+}

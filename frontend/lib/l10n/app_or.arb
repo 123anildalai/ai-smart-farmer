@@ -1,0 +1,22 @@
+{
+  "@@locale": "or",
+  "appTitle": "କୃଷକ ସହାୟକ",
+  "takePhoto": "ଫଟୋ ନିଅନ୍ତୁ",
+  "chooseGallery": "ଗ୍ୟାଲେରୀରୁ ବାଛନ୍ତୁ",
+  "analyzing": "ଆପଣଙ୍କ ଗଛର ବିଶ୍ଳେଷଣ ହେଉଛି...",
+  "takePlantPhoto": "ଆପଣଙ୍କ ଗଛର ଫଟୋ ନିଅନ୍ତୁ",
+  "analysisResult": "ବିଶ୍ଳେଷଣ ଫଳ",
+  "confidenceLabel": "ଭରସା",
+  "waterLabel": "ପାଣି",
+  "sunlightLabel": "ସୂର୍ଯ୍ୟାଲୋକ",
+  "growsInLabel": "ବୃଦ୍ଧି ସମୟ",
+  "daysLabel": "ଦିନ",
+  "healthy": "ଗଛ ସ୍ୱସ୍ଥ ଅଛି",
+  "severityLabel": "ତୀବ୍ରତା",
+  "treatmentLabel": "ଚିକିତ୍ସା",
+  "readAloud": "ଫଳାଫଳ ଶୁଣାନ୍ତୁ",
+  "speechPlant": "ଆପଣଙ୍କ ଗଛ {plantName}।",
+  "speechConfidence": "ଭରସା {confidence} ଶତଂଶ।",
+  "speechHealthy": "ଗଛଟି ସ୍ୱସ୍ଥ ଦେଖାଯାଉଛି।",
+  "speechDisease": "ରୋଗ ଚିହ୍ନଟ ହୋଇଛି: {disease}। {treatment}"
+}

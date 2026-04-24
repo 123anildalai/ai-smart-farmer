@@ -1,0 +1,22 @@
+{
+  "@@locale": "bn",
+  "appTitle": "কৃষক সহায়ক",
+  "takePhoto": "ছবি তুলুন",
+  "chooseGallery": "গ্যালারি থেকে বেছে নিন",
+  "analyzing": "আপনার গাছ বিশ্লেষণ করা হচ্ছে...",
+  "takePlantPhoto": "আপনার গাছের একটি ছবি তুলুন",
+  "analysisResult": "বিশ্লেষণের ফলাফল",
+  "confidenceLabel": "বিশ্বাসযোগ্যতা",
+  "waterLabel": "পানি",
+  "sunlightLabel": "রোদ",
+  "growsInLabel": "বাড়তে সময়",
+  "daysLabel": "দিন",
+  "healthy": "গাছটি সুস্থ",
+  "severityLabel": "তীব্রতা",
+  "treatmentLabel": "চিকিৎসা",
+  "readAloud": "ফলাফল শোনান",
+  "speechPlant": "আপনার গাছ {plantName}।",
+  "speechConfidence": "বিশ্বাসযোগ্যতা {confidence} শতাংশ।",
+  "speechHealthy": "গাছটি সুস্থ দেখাচ্ছে।",
+  "speechDisease": "রোগ ধরা পড়েছে: {disease}। {treatment}"
+}
